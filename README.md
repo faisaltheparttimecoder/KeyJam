@@ -20,6 +20,12 @@ A browser-based keyboard sound toy — no installs, no audio files, just open an
 
 KeyJam has three modes, selectable from the toggle at the top:
 
+<div align="center">
+
+![App Screenshot](https://raw.githubusercontent.com/faisaltheparttimecoder/KeyJam/image/app.png)
+
+</div>
+
 ### ⌨ Mechanical
 
 Every key you press plays a synthesized mechanical switch sound. Pick your switch type from the bar below the toggle:
